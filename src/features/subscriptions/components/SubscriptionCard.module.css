@@ -1,0 +1,52 @@
+.planLine {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--rn-space-3);
+  margin: 0 0 var(--rn-space-1);
+  font-size: var(--rn-text-xl);
+  font-weight: var(--rn-weight-semibold);
+}
+
+.price {
+  margin: 0;
+  color: var(--rn-color-text-muted);
+}
+
+.details {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  gap: var(--rn-space-4);
+  margin: var(--rn-space-5) 0;
+}
+
+.details dt {
+  font-size: var(--rn-text-xs);
+  color: var(--rn-color-text-muted);
+}
+
+.details dd {
+  margin: var(--rn-space-1) 0 0;
+  font-weight: var(--rn-weight-medium);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--rn-space-3);
+}
+
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--rn-space-4);
+}
+
+.empty p {
+  margin: 0;
+}
+
+.alertSpacing {
+  margin-bottom: var(--rn-space-5);
+}
