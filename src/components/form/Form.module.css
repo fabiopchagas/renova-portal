@@ -1,0 +1,15 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--rn-space-4);
+}
+
+.footnote {
+  margin: 0;
+  font-size: var(--rn-text-sm);
+  color: var(--rn-color-text-muted);
+}
+
+.form > [aria-live]:empty {
+  margin-bottom: calc(-1 * var(--rn-space-4));
+}
