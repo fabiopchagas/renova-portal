@@ -1,0 +1,10 @@
+.missing {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--rn-space-4);
+}
+
+.missing p {
+  margin: 0;
+}
