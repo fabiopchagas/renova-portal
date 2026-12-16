@@ -1,0 +1,72 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--rn-space-5);
+  padding: var(--rn-space-6);
+  background: var(--rn-color-surface);
+  border: 1px solid var(--rn-color-border);
+  border-radius: var(--rn-radius-lg);
+  box-shadow: var(--rn-shadow-sm);
+}
+
+.name {
+  margin: 0;
+  font-size: var(--rn-text-xl);
+  font-weight: var(--rn-weight-semibold);
+}
+
+.description {
+  margin: var(--rn-space-1) 0 0;
+  color: var(--rn-color-text-muted);
+  font-size: var(--rn-text-sm);
+}
+
+.price {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--rn-space-1);
+}
+
+.amount {
+  font-size: var(--rn-text-2xl);
+  font-weight: var(--rn-weight-semibold);
+  letter-spacing: -0.01em;
+}
+
+.suffix,
+.equivalent {
+  color: var(--rn-color-text-muted);
+  font-size: var(--rn-text-sm);
+}
+
+.equivalent {
+  margin: calc(-1 * var(--rn-space-4)) 0 0;
+}
+
+.features {
+  display: flex;
+  flex-direction: column;
+  gap: var(--rn-space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--rn-text-sm);
+}
+
+.features li {
+  display: flex;
+  gap: var(--rn-space-2);
+  align-items: flex-start;
+}
+
+.features svg {
+  flex: none;
+  margin-top: 0.15rem;
+  color: var(--rn-color-success);
+}
+
+.cta {
+  margin-top: auto;
+}

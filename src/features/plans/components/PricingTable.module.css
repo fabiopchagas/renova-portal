@@ -1,0 +1,65 @@
+.pricing {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--rn-space-8);
+}
+
+.toggle {
+  display: inline-flex;
+  margin: 0;
+  padding: var(--rn-space-1);
+  border: 1px solid var(--rn-color-border);
+  border-radius: var(--rn-radius-full);
+  background: var(--rn-color-surface);
+}
+
+.toggle legend {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+
+.option {
+  position: relative;
+}
+
+.option input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.option span {
+  display: block;
+  padding: var(--rn-space-2) var(--rn-space-5);
+  border-radius: var(--rn-radius-full);
+  font-size: var(--rn-text-sm);
+  font-weight: var(--rn-weight-medium);
+  color: var(--rn-color-text-muted);
+}
+
+.option input:checked + span {
+  background: var(--rn-color-primary);
+  color: var(--rn-color-on-primary);
+}
+
+.option input:focus-visible + span {
+  outline: 2px solid var(--rn-color-focus);
+  outline-offset: 2px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: var(--rn-space-5);
+  width: 100%;
+}
+
+.pricing:has(input[value='month']:checked) [data-interval='year'],
+.pricing:has(input[value='year']:checked) [data-interval='month'] {
+  display: none;
+}
