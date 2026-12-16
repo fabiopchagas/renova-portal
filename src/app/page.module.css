@@ -1,0 +1,76 @@
+.hero {
+  padding: var(--rn-space-12) 0 var(--rn-space-10);
+  text-align: center;
+}
+
+.eyebrow {
+  margin: 0 0 var(--rn-space-3);
+  color: var(--rn-color-primary);
+  font-size: var(--rn-text-sm);
+  font-weight: var(--rn-weight-semibold);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.title {
+  max-width: 40rem;
+  margin: 0 auto;
+  font-size: clamp(2rem, 5vw, 3rem);
+  letter-spacing: -0.02em;
+}
+
+.lead {
+  max-width: 36rem;
+  margin: var(--rn-space-4) auto 0;
+  color: var(--rn-color-text-muted);
+  font-size: var(--rn-text-lg);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--rn-space-3);
+  margin-top: var(--rn-space-8);
+}
+
+.highlights {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: var(--rn-space-5);
+  margin-block: 0;
+  padding: 0 0 var(--rn-space-12);
+  list-style: none;
+}
+
+.highlights h2 {
+  margin: 0 0 var(--rn-space-2);
+  font-size: var(--rn-text-md);
+}
+
+.highlights p {
+  margin: 0;
+  color: var(--rn-color-text-muted);
+  font-size: var(--rn-text-sm);
+}
+
+.plans {
+  padding: var(--rn-space-12) 0;
+  border-top: 1px solid var(--rn-color-border);
+  scroll-margin-top: var(--rn-space-4);
+}
+
+.plansHeader {
+  margin-bottom: var(--rn-space-8);
+  text-align: center;
+}
+
+.plansHeader h2 {
+  margin: 0;
+  font-size: var(--rn-text-2xl);
+}
+
+.plansHeader p {
+  margin: var(--rn-space-2) 0 0;
+  color: var(--rn-color-text-muted);
+}

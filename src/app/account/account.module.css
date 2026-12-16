@@ -1,0 +1,18 @@
+.page {
+  padding: var(--rn-space-8) 0 var(--rn-space-12);
+}
+
+.title {
+  margin: 0;
+  font-size: var(--rn-text-2xl);
+}
+
+.greeting {
+  margin: 0;
+  color: var(--rn-color-text-muted);
+}
+
+.skeleton {
+  border-radius: var(--rn-radius-lg);
+  background: var(--rn-color-surface-muted);
+}
