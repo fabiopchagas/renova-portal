@@ -1,0 +1,7 @@
+.footer {
+  margin-top: auto;
+  padding: var(--rn-space-8) 0;
+  border-top: 1px solid var(--rn-color-border);
+  font-size: var(--rn-text-sm);
+  color: var(--rn-color-text-muted);
+}

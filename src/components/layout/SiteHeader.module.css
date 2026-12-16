@@ -1,0 +1,72 @@
+.header {
+  border-bottom: 1px solid var(--rn-color-border);
+  background: var(--rn-color-surface);
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--rn-space-4);
+  min-height: 4rem;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: var(--rn-space-2);
+  color: var(--rn-color-text);
+  font-size: var(--rn-text-lg);
+  font-weight: var(--rn-weight-semibold);
+  text-decoration: none;
+}
+
+.mark {
+  width: 1.75rem;
+  height: 1.75rem;
+}
+
+.mark rect {
+  fill: var(--rn-color-primary);
+}
+
+.mark path {
+  fill: none;
+  stroke: var(--rn-color-on-primary);
+  stroke-width: 2.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: var(--rn-space-2);
+}
+
+.navLink {
+  padding: var(--rn-space-2) var(--rn-space-3);
+  border-radius: var(--rn-radius-md);
+  color: var(--rn-color-text);
+  font-size: var(--rn-text-sm);
+  font-weight: var(--rn-weight-medium);
+  text-decoration: none;
+}
+
+.navLink:hover {
+  background: var(--rn-color-surface-hover);
+}
+
+.account {
+  display: flex;
+  align-items: center;
+  gap: var(--rn-space-2);
+  min-width: 5.5rem;
+  justify-content: flex-end;
+}
+
+@media (max-width: 30rem) {
+  .hideOnSmall {
+    display: none;
+  }
+}

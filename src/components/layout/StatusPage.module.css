@@ -1,0 +1,31 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--rn-space-4);
+  max-width: 36rem;
+  padding: var(--rn-space-12) 0;
+}
+
+.code {
+  margin: 0;
+  color: var(--rn-color-primary);
+  font-size: var(--rn-text-sm);
+  font-weight: var(--rn-weight-semibold);
+}
+
+.title {
+  margin: 0;
+  font-size: var(--rn-text-2xl);
+}
+
+.text {
+  margin: 0;
+  color: var(--rn-color-text-muted);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--rn-space-3);
+}

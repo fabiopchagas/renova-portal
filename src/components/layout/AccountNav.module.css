@@ -1,0 +1,25 @@
+.nav {
+  display: flex;
+  gap: var(--rn-space-1);
+  margin: var(--rn-space-5) 0 var(--rn-space-6);
+  border-bottom: 1px solid var(--rn-color-border);
+}
+
+.navLink {
+  margin-bottom: -1px;
+  padding: var(--rn-space-2) var(--rn-space-3);
+  border-bottom: 2px solid transparent;
+  color: var(--rn-color-text-muted);
+  font-size: var(--rn-text-sm);
+  font-weight: var(--rn-weight-medium);
+  text-decoration: none;
+}
+
+.navLink:hover {
+  color: var(--rn-color-text);
+}
+
+.navLink[aria-current='page'] {
+  border-bottom-color: var(--rn-color-primary);
+  color: var(--rn-color-text);
+}
